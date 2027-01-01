@@ -118,7 +118,7 @@ You can find more and detailed information about the device here: [Refoss](https
 
 MIT License
 
-Copyright (c) 2026 zhoulinyue zhoulinyue@meross.com,
+Copyright (c) 2026-2027 zhoulinyue zhoulinyue@meross.com,
 Bluefox dogafox@gmail.com and
 Refoss support@refoss.net
 
